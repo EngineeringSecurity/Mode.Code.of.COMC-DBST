@@ -1,2 +1,3 @@
 # Classification-of-working-modes-of-dual-branch-Swin-Transformer-block-ciphers
 This study presents COMC-DBST, an innovative cipher operation mode classification model leveraging a Dual-Branch Swin Transformer and adaptive image enhancement. 
+Note: The code and data uploaded to this GitHub repository are as of the date of the initial submission of the paper. During the rebuttal and revision process, we refined the model details as well as the experimental details and scale in response to the reviewers' comments and requirements. In case of any discrepancies, the description in the final published version shall prevail. 2026/12/07.
